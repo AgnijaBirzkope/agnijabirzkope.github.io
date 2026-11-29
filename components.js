@@ -12,6 +12,7 @@
         <header class="bar">
           <a class="bar__name" href="${to('#top')}">Agnija Birzkope</a>
           <nav class="bar__links">
+            <a href="${to('#top')}">Home</a>
             <a href="${to('#about')}">About</a>
             <a href="${to('#work')}">Work</a>
             <a href="#contact">Contact</a>
