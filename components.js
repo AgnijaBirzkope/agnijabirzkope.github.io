@@ -18,6 +18,19 @@
             <a href="#contact">Contact</a>
           </nav>
         </header>`;
+      // the bar slides away when you scroll down and comes back as soon as you scroll up
+      const bar = this.querySelector('.bar');
+      let last = scrollY, ticking = false;
+      const update = () => {
+        ticking = false;
+        const y = scrollY;
+        if (y < 80 || bar.contains(document.activeElement)) bar.classList.remove('is-hidden');
+        else if (y > last + 6) bar.classList.add('is-hidden');
+        else if (y < last - 6) bar.classList.remove('is-hidden');
+        last = y;
+      };
+      addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      bar.addEventListener('focusin', () => bar.classList.remove('is-hidden'));
     }
   }
 
