@@ -604,3 +604,12 @@ ul { list-style: none; }
   .panel__facts dd, .methods__list li { font-size: clamp(15px, 1.3vw, 20px); }
   .panel__facts dt, .methods__label { font-size: 11px; }
 }
+/* narrower desktop windows: the picture and the details share the card without overlapping */
+@media (min-width: 821px) and (max-width: 1199px) and (min-height: 700px) {
+  .panel.is-active .panel__media { width: 31vw; }
+  .panel.is-active .panel__media img { transform: scale(1.14); }
+  .panel.is-active .panel__body { width: 28vw; }
+  .panel__facts dl > div, .methods { grid-template-columns: 72px minmax(0, 1fr); gap: 10px; }
+  .panel__intro p { font-size: clamp(16px, 1.9vw, 22px); }
+  .panel__facts dd, .methods__list li { font-size: 13px; }
+}
