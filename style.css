@@ -469,7 +469,7 @@ ul { list-style: none; }
 
 .hero__lead { margin: 0 var(--gutter); max-width: 444px; font-size: 22px; font-weight: 400; letter-spacing: 0; line-height: normal; font-family: var(--font-body); }
 .hero__below { margin: 0 var(--gutter); flex-wrap: wrap; row-gap: 32px; }
-.hero__who { font-size: 64px; letter-spacing: -.05em; line-height: normal; }
+.hero__who { font-size: 48px; letter-spacing: -.025em; line-height: normal; }
 .hero__role { margin-top: 10px; font-size: 22px; font-weight: 500; letter-spacing: -.05em; line-height: normal; font-family: var(--font-body); }
 .hero__open { font-weight: 900; font-family: var(--font-display); }
 .about .label, .skills .label { letter-spacing: 0; }
@@ -541,7 +541,7 @@ ul { list-style: none; }
   :root { --gutter: 16px; }
 }
 @media (max-width: 620px) {
-  .hero__who { font-size: 40px; }
+  .hero__who { font-size: 36px; }
   .hero__role, .hero__lead { font-size: 20px; }
   .note p { font-size: 16px; }
   .row2__big { font-size: 22px; }
