@@ -27,7 +27,7 @@ ul { list-style: none; }
   min-height: 100svh;
   background: var(--bg); color: var(--grey);
   display: flex; flex-direction: column; justify-content: space-between; gap: 4vh;
-  padding: calc(var(--bar-h) + 6vh) 0 5vh;
+  padding: calc(var(--bar-h) + 40px) 0 40px;
   overflow: hidden;
 }
 /* big word: same colour as the page, so the parts outside the black band vanish */
@@ -498,8 +498,8 @@ ul { list-style: none; }
 .how__title { font-size: clamp(18px, 1.8vw, 26px); font-weight: 900; line-height: normal; text-transform: uppercase; }
 .how__stage ul { list-style: none; font-size: 16px; font-weight: 500; }
 .how__stage li { line-height: 26px; }
-.tools { display: flex; flex-direction: column; gap: 24px; }
-.tools__title { font-size: clamp(36px, 4.45vw, 64px); font-weight: 900; letter-spacing: -.03em; line-height: .85; text-transform: uppercase; }
+.tools { display: flex; flex-direction: column; gap: 24px; padding-bottom: 30px; }
+.tools__title { font-size: clamp(36px, 4.45vw, 64px); font-weight: 900; letter-spacing: -.03em; line-height: .72; text-transform: uppercase; }
 .tools__rows { display: flex; flex-direction: column; }
 .trow { display: grid; grid-template-columns: minmax(200px, 400px) minmax(0, 1fr); gap: 40px; padding: 20px 0; border-bottom: 1px solid var(--grey); }
 .trow:first-child { border-top: 3px solid var(--grey); }
@@ -510,8 +510,8 @@ ul { list-style: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px 10px; list-style: none; font-size: 16px; font-weight: 500; line-height: 20px; }
 .chips li:not(:last-child)::after { content: '/'; margin-left: 5px; opacity: .35; }
 .chips--pink { color: var(--pink); }
-.projects__label { margin-top: 8px; }
-.work { padding-top: 24px; scroll-margin-top: calc(var(--bar-h) + 56px); }
+.projects__label { margin-top: 0; }
+.work { padding-top: 24px; padding-bottom: 12px; scroll-margin-top: calc(var(--bar-h) + 56px); }
 
 @media (max-width: 820px) {
   :root { --gutter: 16px; }
@@ -523,3 +523,13 @@ ul { list-style: none; }
   .trow { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .trow__body { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
 }
+
+/* hero spacing exactly as in the design (desktop): intro, band, name block */
+@media (min-width: 821px) {
+  .hero { min-height: 0; justify-content: flex-start; gap: 0; }
+  .hero__lead { margin-bottom: 187px; }
+  .hero__below { margin-top: 182px; }
+}
+
+.row2__main .row2__text + .row2__text { margin-top: 6.4px; }
+.row2__text--one { font-size: min(17px, 1.17vw); }
