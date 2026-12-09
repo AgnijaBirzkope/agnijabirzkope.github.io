@@ -512,6 +512,7 @@ ul { list-style: none; }
 .tools__rows { display: flex; flex-direction: column; }
 .trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px; padding: 20px 0; border-bottom: 2px solid var(--pink); }
 .trow:first-child { border-top: 2px solid var(--pink); }
+.trow:last-child { border-bottom: 0; }
 .trow__title { flex: 1 0 0; min-width: 200px; max-width: 400px; font-size: 28px; font-weight: 900; letter-spacing: -.07em; line-height: 26px; text-transform: uppercase; color: var(--grey); }
 .trow__body { display: flex; flex: 1 0 0; flex-wrap: wrap; align-items: flex-start; gap: 16px 50px; min-width: 280px; }
 .trow__body > div { flex: 1 0 0; min-width: 200px; padding-top: 13px; }
