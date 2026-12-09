@@ -509,7 +509,7 @@ ul { list-style: none; }
 .how__title { font-size: 26px; font-weight: 900; line-height: normal; text-transform: uppercase; font-family: var(--font-display); }
 .how__stage ul { list-style: none; font-size: 16px; font-weight: 500; font-family: var(--font-body); }
 .how__stage li { line-height: 26px; }
-.tools { display: flex; flex-direction: column; gap: 24px; padding-bottom: 30px; }
+.tools { display: flex; flex-direction: column; gap: 24px; padding-bottom: 30px; container: tools / inline-size; }
 .tools__rows { display: flex; flex-direction: column; }
 .trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 24px; padding: 20px 0; border-bottom: 1px solid #fff; }
 .trow:first-child { border-top: 1px solid #fff; }
@@ -519,8 +519,15 @@ ul { list-style: none; }
 .trow__body { display: contents; }
 .trow__body > div { flex: 1 0 0; min-width: 240px; padding-top: 13px; }
 /* a single list (UX/UI row) runs across the second and third column, so it never wraps early */
-@media (min-width: 830px) {
+@container tools (min-width: 768px) {
   .trow__body > div:only-child { flex: 0 0 calc((100% - 48px) * 2 / 3 + 24px); }
+}
+/* two-column width: the title on the left, Skills and Tools stacked in the second column */
+@container tools (min-width: 504px) and (max-width: 767px) {
+  .trow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+  .trow__title { grid-column: 1; grid-row: 1 / span 2; }
+  .trow__body > div:nth-child(1) { grid-column: 2; grid-row: 1; }
+  .trow__body > div:nth-child(2) { grid-column: 2; grid-row: 2; padding-top: 24px; }
 }
 .trow__label { margin-bottom: 10px; font-size: 12px; font-weight: 900; letter-spacing: 2px; line-height: 12px; text-transform: uppercase; color: var(--grey); font-family: var(--font-display); }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; list-style: none; font-size: 16px; font-weight: 500; line-height: 20px; font-family: var(--font-body); }
