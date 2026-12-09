@@ -482,8 +482,9 @@ ul { list-style: none; }
 .about { display: flex; flex-direction: column; gap: 32px; padding: 40px var(--gutter); background: var(--grey); color: var(--black); }
 .about, .skills, .row2 { scroll-margin-top: var(--bar-h); }
 .about__top { display: flex; flex-wrap: wrap; align-items: stretch; gap: 32px 24px; }
-.about__photo { flex: 1 0 0; min-width: 240px; max-width: 445px; min-height: 289px; margin: 0; position: relative; }
-.about__photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: grayscale(1); }
+.about__photo { flex: 1 0 0; min-width: 240px; max-width: 445px; min-height: 289px; margin: 0; position: relative; overflow: hidden; container-type: size; }
+/* the face (about 61% across and 42% down the picture) sits in the middle of the frame, whatever its shape */
+.about__photo img { position: absolute; left: 50%; top: 50%; display: block; width: max(130cqw, 120cqh); height: auto; max-width: none; transform: translate(-61%, -42%); filter: grayscale(1); }
 .about__intro { display: flex; flex: 1 0 0; flex-direction: column; gap: 32px; min-width: 280px; }
 .about__statement { font-size: 18px; font-weight: 500; line-height: 26px; font-family: var(--font-body); }
 .about__notes { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 24px; }
