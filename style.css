@@ -493,6 +493,7 @@ ul { list-style: none; }
 .row2__main { display: flex; flex: 1 0 0; flex-direction: column; align-items: flex-start; gap: 20px; min-width: 300px; }
 .row2__big { font-size: 26px; font-weight: 900; line-height: normal; text-transform: uppercase; }
 .row2__big span { color: var(--pink); }
+.label--meta { color: #8a8a8a; }
 .row2__mid { font-size: 20px; font-weight: 900; line-height: normal; text-transform: uppercase; }
 .row2__text { font-size: 17px; font-weight: 500; line-height: 26.4px; }
 .row2__main .row2__text + .row2__text { margin-top: 6.4px; }
