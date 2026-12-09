@@ -503,15 +503,15 @@ ul { list-style: none; }
 .skills { display: flex; flex-direction: column; gap: 32px; padding: 40px var(--gutter) 0; background: var(--bg); color: #fff; }
 .how { display: flex; flex-direction: column; gap: 24px; }
 .how__grid { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 24px; list-style: none; }
-.how__stage { display: flex; flex: 1 0 0; flex-direction: column; gap: 24px; min-width: 240px; border-top: 2px solid var(--pink); }
+.how__stage { display: flex; flex: 1 0 0; flex-direction: column; gap: 24px; min-width: 240px; border-top: 1px solid #fff; }
 .how__num { font-size: 64px; font-weight: 900; letter-spacing: -.05em; line-height: normal; color: var(--pink); }
 .how__title { font-size: 26px; font-weight: 900; line-height: normal; text-transform: uppercase; }
 .how__stage ul { list-style: none; font-size: 16px; font-weight: 500; }
 .how__stage li { line-height: 26px; }
 .tools { display: flex; flex-direction: column; gap: 24px; padding-bottom: 30px; }
 .tools__rows { display: flex; flex-direction: column; }
-.trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px; padding: 20px 0; border-bottom: 2px solid var(--pink); }
-.trow:first-child { border-top: 2px solid var(--pink); }
+.trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px; padding: 20px 0; border-bottom: 1px solid #fff; }
+.trow:first-child { border-top: 1px solid #fff; }
 .trow:last-child { border-bottom: 0; }
 .trow__title { flex: 1 0 0; min-width: 200px; max-width: 400px; font-size: 28px; font-weight: 900; letter-spacing: -.07em; line-height: 26px; text-transform: uppercase; color: var(--grey); }
 .trow__body { display: flex; flex: 1 0 0; flex-wrap: wrap; align-items: flex-start; gap: 16px 50px; min-width: 280px; }
