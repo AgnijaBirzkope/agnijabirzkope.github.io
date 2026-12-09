@@ -509,10 +509,9 @@ ul { list-style: none; }
 .how__stage ul { list-style: none; font-size: 16px; font-weight: 500; }
 .how__stage li { line-height: 26px; }
 .tools { display: flex; flex-direction: column; gap: 24px; padding-bottom: 30px; }
-.tools__title { font-size: 64px; font-weight: 900; letter-spacing: -.03em; line-height: 46px; text-transform: uppercase; }
 .tools__rows { display: flex; flex-direction: column; }
-.trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px; padding: 20px 0; border-bottom: 1px solid var(--grey); }
-.trow:first-child { border-top: 3px solid var(--grey); }
+.trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px; padding: 20px 0; border-bottom: 2px solid var(--pink); }
+.trow:first-child { border-top: 2px solid var(--pink); }
 .trow__title { flex: 1 0 0; min-width: 200px; max-width: 400px; font-size: 28px; font-weight: 900; letter-spacing: -.07em; line-height: 26px; text-transform: uppercase; color: var(--grey); }
 .trow__body { display: flex; flex: 1 0 0; flex-wrap: wrap; align-items: flex-start; gap: 16px 50px; min-width: 280px; }
 .trow__body > div { flex: 1 0 0; min-width: 200px; padding-top: 13px; }
@@ -534,6 +533,5 @@ ul { list-style: none; }
   .row2__big { font-size: 22px; }
   .row2__text { font-size: 16px; }
   .how__num { font-size: 48px; }
-  .tools__title { font-size: 40px; line-height: 40px; }
   .trow__title { font-size: 24px; }
 }
