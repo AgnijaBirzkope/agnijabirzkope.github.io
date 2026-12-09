@@ -39,7 +39,7 @@
       this.innerHTML = `
         <footer class="contact" id="contact">
           <div class="contact__row">
-            <p class="contact__lead">Let’s work<br>together.</p>
+            <p class="contact__lead">Let’s work together.</p>
             <nav class="contact__links" aria-label="Contact">
               <a href="mailto:birzkope.a@gmail.com"><span>birzkope.a@gmail.com</span><i></i></a>
               <a href="https://www.linkedin.com/in/agnija-birzkope-71b853339/" target="_blank" rel="noopener"><span>LinkedIn</span><i></i></a>
