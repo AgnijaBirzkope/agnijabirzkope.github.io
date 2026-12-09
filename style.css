@@ -509,11 +509,11 @@ ul { list-style: none; }
 .how__title { font-size: 26px; font-weight: 900; line-height: normal; text-transform: uppercase; font-family: var(--font-display); }
 .how__stage ul { list-style: none; font-size: 16px; font-weight: 500; font-family: var(--font-body); }
 .how__stage li { line-height: 26px; }
-.tools { display: flex; flex-direction: column; gap: 24px; padding-bottom: 30px; container: tools / inline-size; }
+.tools { display: flex; flex-direction: column; gap: 24px; container: tools / inline-size; }
 .tools__rows { display: flex; flex-direction: column; }
 .trow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 24px; padding: 20px 0; border-bottom: 1px solid #fff; }
 .trow:first-child { border-top: 1px solid #fff; }
-.trow:last-child { border-bottom: 0; }
+.trow:last-child { border-bottom: 0; padding-bottom: 0; }
 .trow__title { flex: 1 0 0; min-width: 240px; font-size: 28px; font-weight: 900; letter-spacing: -.07em; line-height: 26px; text-transform: uppercase; color: var(--grey); font-family: var(--font-display); }
 /* the title and the two lists sit on the same three columns as the How I work stages above */
 .trow__body { display: contents; }
