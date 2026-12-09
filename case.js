@@ -79,49 +79,6 @@
     addEventListener('resize', queue);
     update();
   }
-
-  /* ---------- planning route: fills as you scroll, stops light up when the line reaches them ---------- */
-  $$('.route').forEach((route) => {
-    const stops = $$('.stop', route);
-    const line = document.createElement('div');
-    line.className = 'route__line';
-    line.setAttribute('aria-hidden', 'true');
-    line.innerHTML = '<span class="route__fill"></span>';
-    route.prepend(line);
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let queued = false;
-    const update = () => {
-      queued = false;
-      const rr = route.getBoundingClientRect();
-      const nodes = stops.map(s => $('.node', s).getBoundingClientRect());
-      const horizontal = getComputedStyle(route).gridTemplateColumns.split(' ').length > 1;
-      const c = (n) => horizontal ? n.left + n.width / 2 - rr.left : n.top + n.height / 2 - rr.top;
-      const start = c(nodes[0]);
-      const length = c(nodes[nodes.length - 1]) - start;
-      route.style.setProperty(horizontal ? '--x0' : '--y0', start + 'px');
-      route.style.setProperty('--len', length + 'px');
-      const vh = innerHeight;
-      const range = Math.max(rr.height, vh * 0.5);
-      const p = reduce ? 1 : Math.min(1, Math.max(0, (vh * 0.82 - rr.top) / range));
-      route.style.setProperty('--f', p.toFixed(4));
-      const reachedAt = start + p * length + 2;
-      let last = -1;
-      stops.forEach((el, i) => {
-        const reached = reduce || c(nodes[i]) <= reachedAt;
-        el.classList.toggle('is-reached', reached);
-        if (reached) last = i;
-      });
-      stops.forEach((el, i) => {
-        el.classList.toggle('is-active', i === last && last < stops.length - 1);
-        el.classList.toggle('is-passed', i < last || (i === last && last === stops.length - 1));
-      });
-    };
-    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
-    addEventListener('scroll', queue, { passive: true });
-    addEventListener('resize', queue);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(queue);
-    update();
-  });
 })();
 
 /* ---------- title band: the letters rise in one by one, then ride a slow wave and lift towards the cursor (like the home page) ---------- */
