@@ -14,7 +14,7 @@
           <nav class="bar__links">
             <a href="${to('#top')}">Home</a>
             <a href="${to('#about')}">About</a>
-            <a href="${to('#work')}">Work</a>
+            <a href="${to('#work')}">Projects</a>
             <a href="#contact">Contact</a>
           </nav>
         </header>`;
