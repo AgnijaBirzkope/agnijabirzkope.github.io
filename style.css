@@ -472,10 +472,9 @@ ul { list-style: none; }
 .hero__role { margin-top: 10px; font-size: 22px; font-weight: 500; letter-spacing: -.05em; line-height: normal; }
 .hero__open { font-weight: 900; }
 .about .label, .skills .label { letter-spacing: 0; }
+/* the landing screen always fits the window: intro on top, name at the bottom, the band in between */
 @media (min-width: 821px) {
-  .hero { min-height: 0; justify-content: flex-start; gap: 0; }
-  .hero__lead { margin-bottom: 187px; }
-  .hero__below { margin-top: 182px; }
+  .hero { height: 100svh; min-height: 520px; justify-content: space-between; gap: 0; }
 }
 
 /* about */
