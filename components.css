@@ -7,19 +7,22 @@
   --pink: #f4a3b7;
   --white: #ffffff;
   --bar-h: 51px;
+  --font-display: "Archivo", system-ui, sans-serif;   /* headings, labels, bold and uppercase text */
+  --font-body: "Figtree", system-ui, sans-serif;      /* body text, regular and medium */
   --ease: cubic-bezier(.7, 0, .2, 1);
 }
 @media (max-width: 820px) { :root { --bar-h: 56px; } }
 
 site-header, site-footer { display: contents; }
+h1, h2, h3, h4, h5, h6, b, strong, th, .label { font-family: var(--font-display); }
 
 /* ---------- label ---------- */
-.label { font-size: 12px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+.label { font-size: 12px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; font-family: var(--font-display); }
 
 /* ---------- button: the rounded pill ---------- */
 .btn {
   display: inline-block; flex: none; white-space: nowrap; text-decoration: none; cursor: pointer;
-  font-family: inherit; font-size: 11px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; line-height: normal;
+  font-family: var(--font-display); font-size: 11px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; line-height: normal;
   padding: 11px 18px; border-radius: 100px; border: 0;
   background: var(--black); color: var(--grey);
 }
@@ -41,11 +44,12 @@ site-header, site-footer { display: contents; }
   line-height: normal;
   letter-spacing: 0;
   text-transform: uppercase;
+  font-family: var(--font-display);
 }
 .bar.is-hidden { transform: translateY(-100%); }
 @media (prefers-reduced-motion: reduce) { .bar { transition: none; } }
 .bar a { color: inherit; text-decoration: none; }
-.bar__name { font-weight: 900; }
+.bar__name { font-weight: 900; font-family: var(--font-display); }
 .bar__links { display: flex; gap: 21px; }
 .bar a:hover { color: var(--pink); }
 @media (max-width: 820px) {
@@ -54,23 +58,24 @@ site-header, site-footer { display: contents; }
 }
 
 /* ---------- footer ---------- */
-.contact { background: var(--pink); color: var(--black); padding: 88px 28px 28px; font-size: 16px; font-weight: 400; line-height: normal; }
+.contact { background: var(--pink); color: var(--black); padding: 88px 28px 28px; font-size: 16px; font-weight: 400; line-height: normal; font-family: var(--font-body); }
 .contact a { color: inherit; text-decoration: none; }
 .contact__row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
-.contact__lead { font-size: clamp(34px, 5.4vw, 88px); font-weight: 900; line-height: .95; letter-spacing: -.05em; text-transform: uppercase; max-width: 9em; }
+.contact__lead { font-size: clamp(34px, 5.4vw, 88px); font-weight: 900; line-height: .95; letter-spacing: -.05em; text-transform: uppercase; max-width: 9em; font-family: var(--font-display); }
 .contact__links { display: flex; flex-direction: column; width: min(460px, 100%); }
 .contact__links a {
   display: flex; justify-content: space-between; align-items: center; gap: 20px;
   padding: 18px 0; border-top: 2px solid var(--black);
   font-size: clamp(16px, 1.5vw, 24px); font-weight: 900; letter-spacing: -.01em;
   transition: background .3s ease, color .3s ease, padding .3s var(--ease);
+  font-family: var(--font-display);
 }
 .contact__links a:last-child { border-bottom: 2px solid var(--black); }
 .contact__links a i { font-style: normal; transition: transform .3s var(--ease); }
 .contact__links a:hover { background: var(--black); color: var(--pink); padding-left: 16px; padding-right: 16px; }
 .contact__links a:hover i { transform: translate(3px, -3px); }
-.contact__links a.is-copied i { transform: none; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
-.contact__foot { margin-top: 56px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.contact__links a.is-copied i { transform: none; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; font-family: var(--font-display); }
+.contact__foot { margin-top: 56px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-family: var(--font-display); }
 .contact__foot a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* tablet: the heading and the link list stack and use the whole width, the way the rest of the page does */
 @media (min-width: 821px) and (max-width: 1100px) {
