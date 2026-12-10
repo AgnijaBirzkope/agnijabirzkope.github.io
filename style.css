@@ -253,7 +253,7 @@ ul { list-style: none; }
 .panel__num { position: absolute; left: 10px; top: 10px; font-family: var(--font-display); font-size: min(150px, 100cqw, 24cqh); font-weight: 900; line-height: 1.09; }
 .panel__title { position: absolute; left: 10px; bottom: 10px; font-family: var(--font-display); font-size: min(36px, (100cqw - 20px) / 8.4); font-weight: 900; line-height: 1.09; text-transform: uppercase; white-space: nowrap; transition: opacity .3s ease; }
 
-.panel__phones { position: absolute; z-index: 1; display: block; top: 9cqh; left: calc(var(--open) * .12); width: calc(var(--open) * .87); height: calc(91cqh - 192px); object-fit: contain; opacity: 0; pointer-events: none; transition: opacity .35s ease; }
+.panel__phones { position: absolute; z-index: 1; display: block; top: 9cqh; left: calc(var(--open) * .12); width: calc(var(--open) * .87); height: calc(91cqh - 192px); object-fit: contain; transform: scale(.9); opacity: 0; pointer-events: none; transition: opacity .35s ease; }
 .panel__info { position: absolute; z-index: 2; left: 10px; bottom: 28px; width: calc(var(--open) - 20px); display: flex; flex-direction: column; gap: 18px; opacity: 0; pointer-events: none; transition: opacity .3s ease; }
 .panel__name { display: flex; align-items: flex-end; min-height: 2.18em; font-family: var(--font-display); font-size: 36px; font-weight: 900; line-height: 1.09; text-transform: uppercase; }
 .panel__text { max-width: 468px; font-family: var(--font-body); font-size: 16px; font-weight: 500; line-height: 26px; }
