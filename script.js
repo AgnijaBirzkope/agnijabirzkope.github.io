@@ -30,7 +30,7 @@
   /* ---------- phone only: the cards stay pinned and the one you have scrolled to opens ---------- */
   // desktop is untouched: cards open on hover and close when the mouse leaves
   const work = document.getElementById('work');
-  const phone = window.matchMedia('(max-width: 820px)');
+  const phone = window.matchMedia('(max-width: 1024px)');
   let scrollIdx = -1;
   const idxFromScroll = () => {
     const room = work.offsetHeight - wrap.offsetHeight;          // how far the cards stay pinned
