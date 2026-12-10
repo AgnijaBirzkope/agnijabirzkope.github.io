@@ -287,7 +287,7 @@ ul { list-style: none; }
 
 /* tablet and phone: no phone pictures. The cards stack; the one you have scrolled to opens just far enough for its text */
 @media (max-width: 1024px) {
-  .panels { flex-direction: column; align-items: stretch; padding: 0 10px 10px; gap: 6px; }
+  .panels { position: sticky; top: var(--bar-h); flex-direction: column; align-items: stretch; padding: 0 10px 10px; gap: 6px; }
   .panel { --open: calc(100vw - 20px); height: auto; }
   .panels.has-active .panel.is-active { flex: 0 0 320px; }
   .panel__phones { display: none; }
