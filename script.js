@@ -14,9 +14,9 @@
     if (canHover) p.addEventListener('mouseenter', () => activate(p));
     p.addEventListener('focus', () => activate(p));
     // the whole card is a link to its case study: click anywhere on it (a first tap on touch only opens the card)
-    const go = p.querySelector('.cta');
+    const go = p.querySelector('.panel__link');
     p.addEventListener('click', (e) => {
-      if (e.target.closest('a')) return;                 // the button itself works as a normal link
+      if (e.target.closest('a')) return;                 // the link itself works as a normal link
       if (!canHover && !p.classList.contains('is-active')) { activate(p); return; }
       if (go) location.href = go.href;
     });
